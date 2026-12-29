@@ -21,5 +21,8 @@ regulatory-style safety/demographics reporting using simulated trial data.
 ## How to Run
 Open `end_to_end_pipeline.sas` in **SAS OnDemand for Academics** (or Base SAS), update the `%let outpath=` macro variable to your preferred output folder, and run the script.
 
+## Sample Output Tables (Generated in SAS OnDemand for Academics)
+<img width="1271" height="407" alt="sample_tlf_tables png" src="https://github.com/user-attachments/assets/f9c39485-2a48-46a9-9139-b80df49d05c8" />
+
 ## Author
 **Shravya** — M.Pharm (Pharmacology), 2026 | Aspiring Clinical SAS Programmer / Clinical Data Associate
