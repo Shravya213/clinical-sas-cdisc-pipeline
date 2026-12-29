@@ -24,5 +24,8 @@ Open `end_to_end_pipeline.sas` in **SAS OnDemand for Academics** (or Base SAS), 
 ## Sample Output Tables (Generated in SAS OnDemand for Academics)
 <img width="1271" height="407" alt="sample_tlf_tables png" src="https://github.com/user-attachments/assets/f9c39485-2a48-46a9-9139-b80df49d05c8" />
 
+## Outputs
+Generated regulatory-style summary outputs (`Table 14.1.1` – Summary of Age, `Table 14.3.1` – Unique Patients with TEAEs) are uploaded directly in this repository.
+
 ## Author
 **Shravya** — M.Pharm (Pharmacology), 2026 | Aspiring Clinical SAS Programmer / Clinical Data Associate
